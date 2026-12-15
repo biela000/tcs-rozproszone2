@@ -1,0 +1,4 @@
+# trojkat: 12 wiadomości, a ograniczenie z artykulu daje 10
+R a
+R b
+a b
